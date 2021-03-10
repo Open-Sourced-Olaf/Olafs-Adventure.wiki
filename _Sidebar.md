@@ -4,7 +4,7 @@ Sr. | Status | Tasks | Date
 |:------|:-------:|:----------:|------------:|
 1 | ✅ | Plot | 08/Mar
 2 | ✅ | Level Structure | 08/Mar
-3 |✅ | Level Sketch | 10-/Mar
+3 |✅ | Level Sketch | 10/Mar
 4 | - | Level Design | -/Mar
 5 | - | Coding | -/Mar
 6 | - | Integration | -/Mar
